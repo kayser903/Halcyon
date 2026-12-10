@@ -1,0 +1,9 @@
+.DS_Store
+build/
+DerivedData/
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+build-release*.log
+publish-github.log

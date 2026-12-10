@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	Halcyon is distributed directly (Developer ID + notarization), not through the Mac App Store.
+	A sandboxed app cannot read other apps' caches in ~/Library/Caches or their support files,
+	so the App Sandbox is off. Least privilege is enforced instead by:
+	  * Hardened Runtime (enabled in build settings) with no exceptions,
+	  * macOS privacy consent (TCC) for personal folders and Full Disk Access,
+	  * the auditable ProtectedPathPolicy, read-only scanning and Trash-only cleanup.
+	No other entitlements are requested. See Documentation/Distribution.md.
+	-->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+</dict>
+</plist>
